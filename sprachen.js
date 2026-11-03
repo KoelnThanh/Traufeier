@@ -98,7 +98,7 @@ export const TEXTE = {
 
     "schritte.titel": "Noch zu tun",
     "schritte.zusage": "Zu- oder Absage gegeben",
-    "schritte.steckbrief": "Einen Satz über dich geschrieben",
+    "schritte.steckbrief": "Ein paar Sätze über dich geschrieben",
     "schritte.foto": "Ein Foto hochgeladen",
     "schritte.kueche": "Der Küche Bescheid gegeben",
     "schritte.buffet": "Etwas fürs Buffet eingetragen",
@@ -118,7 +118,7 @@ export const TEXTE = {
     "danke.titel": "Danke, dass ihr da wart.",
     "danke.fotos": "Zu den Fotos",
     "steckbrief.label":
-      "Ein Satz über dich <span class='zusatz'>— für die anderen Gäste</span>",
+      "Ein paar Sätze über dich <span class='zusatz'>— für die anderen Gäste</span>",
     "steckbrief.ph": "Wie kennst du uns? Was machst du so?",
     "foto.label": "Dein Foto",
     "foto.alt": "Dein aktuelles Foto",
@@ -468,7 +468,7 @@ export const TEXTE = {
 
     "schritte.titel": "Still to do",
     "schritte.zusage": "Said yes or no",
-    "schritte.steckbrief": "Wrote a line about yourself",
+    "schritte.steckbrief": "Wrote a few lines about yourself",
     "schritte.foto": "Uploaded a photo",
     "schritte.kueche": "Told the kitchen",
     "schritte.buffet": "Signed up for the buffet",
@@ -488,7 +488,7 @@ export const TEXTE = {
     "danke.titel": "Thank you for being there.",
     "danke.fotos": "See the photos",
     "steckbrief.label":
-      "A line about you <span class='zusatz'>— for the other guests</span>",
+      "A few lines about you <span class='zusatz'>— for the other guests</span>",
     "steckbrief.ph": "How do you know us? What do you do?",
     "foto.label": "Your photo",
     "foto.alt": "Your current photo",
@@ -838,7 +838,7 @@ export const TEXTE = {
 
     "schritte.titel": "Pendiente",
     "schritte.zusage": "Confirmar si vienes",
-    "schritte.steckbrief": "Escribir una frase sobre ti",
+    "schritte.steckbrief": "Escribir unas frases sobre ti",
     "schritte.foto": "Subir una foto",
     "schritte.kueche": "Avisar a la cocina",
     "schritte.buffet": "Apuntarte para el bufé",
@@ -858,7 +858,7 @@ export const TEXTE = {
     "danke.titel": "Gracias por estar con nosotros.",
     "danke.fotos": "Ver las fotos",
     "steckbrief.label":
-      "Una frase sobre ti <span class='zusatz'>— para los demás invitados</span>",
+      "Unas frases sobre ti <span class='zusatz'>— para los demás invitados</span>",
     "steckbrief.ph": "¿De qué nos conoces? ¿A qué te dedicas?",
     "foto.label": "Tu foto",
     "foto.alt": "Tu foto actual",
@@ -1212,7 +1212,7 @@ export const TEXTE = {
 
     "schritte.titel": "Việc cần làm",
     "schritte.zusage": "Đã trả lời có đến hay không",
-    "schritte.steckbrief": "Đã viết một câu về mình",
+    "schritte.steckbrief": "Đã viết vài câu về mình",
     "schritte.foto": "Đã tải ảnh lên",
     "schritte.kueche": "Đã báo cho nhà bếp",
     "schritte.buffet": "Đã đăng ký mang món cho buffet",
@@ -1232,7 +1232,7 @@ export const TEXTE = {
     "danke.titel": "Cảm ơn mọi người đã đến chung vui.",
     "danke.fotos": "Xem ảnh",
     "steckbrief.label":
-      "Một câu về bạn <span class='zusatz'>— cho các khách mời khác</span>",
+      "Vài câu về bạn <span class='zusatz'>— cho các khách mời khác</span>",
     "steckbrief.ph": "Bạn quen chúng mình thế nào? Bạn làm gì?",
     "foto.label": "Ảnh của bạn",
     "foto.alt": "Ảnh hiện tại của bạn",
