@@ -33,6 +33,7 @@ Kein Build-Schritt, kein npm. Läuft auf **Netlify** (Hosting) und
 | `saal.jpg` | Der gedeckte Saal – über der Adresse der Feier (`ORTE.fest.bild`) |
 | `titelbild.jpg` | Euer Foto in der Einladungskarte (Ausschnitt, 1000×800) |
 | `getraenke.sql` | Spalte „Was trinkst du?“ und View `getraenke_stand` |
+| `kueche-offen.sql` | Macht `kueche` ohne Anmeldung lesbar (für `planung.html`) |
 
 Originalfotos liegen in `02-MVP/bilder/` (nicht auf GitHub). Auf die Seite
 kommt nur, was ihr bewusst ins Hauptverzeichnis legt – es ist öffentlich
@@ -56,11 +57,15 @@ Supabase → **SQL Editor**, nacheinander ausführen: `schema.sql`,
 |---|---|---|
 | `gaeste` | ihr, im Table Editor | alle |
 | `profile` | die Gäste | alle |
-| `kueche` | die Gäste | **nur ihr** |
+| `kueche` | die Gäste | alle (seit `kueche-offen.sql`) |
 | `speisen` | die Gäste | alle |
 
-Allergien liegen bewusst getrennt: Der öffentliche Schlüssel darf `kueche`
-nur beschreiben, nie auslesen. Schlüssel ist überall der **Name** –
+Allergien liegen in einer eigenen Tabelle. Ursprünglich durfte der
+öffentliche Schlüssel `kueche` nur beschreiben. Seit 01.12.2026 darf er sie
+auch lesen (`kueche-offen.sql`), damit `planung.html` ohne Anmeldung
+auskommt – Thanh ist der Einzige, der dort reinschaut. Preis: Wer Seite oder
+Repo kennt, kann die Angaben mit dem Schlüssel abrufen. Gäste sehen sie auf
+der Einladung weiterhin nicht. Schlüssel ist überall der **Name** –
 `on update cascade` lässt Tippfehler-Korrekturen durchschlagen, Namen
 müssen deshalb eindeutig sein.
 
@@ -122,7 +127,8 @@ jedem Push. Er braucht keine Secrets – URL und publishable Key sind ohnehin
 3. In `erweiterung.sql` ganz unten eure beiden Adressen eintragen, im
    SQL-Editor ausführen. **Die Datei danach nicht mit euren Adressen
    committen** – das Repo ist öffentlich.
-4. `planung.html` öffnen, anmelden. Die Küchenangaben erscheinen.
+4. `kueche-offen.sql` ausführen. Dann zeigt `planung.html` die Küchenangaben
+   auch ohne Anmeldung.
 
 Bis dahin läuft alles weiter; Musikwünsche und persönliche Links bleiben
 nur unsichtbar, und `planung.html` zeigt einen Hinweis.
@@ -357,11 +363,13 @@ Programmpunkt, am Tag selbst ist der aktuelle Punkt gefüllt.
 
 ## Planung
 
-`planung.html` zeigt ohne Anmeldung alles außer den Küchenangaben:
+`planung.html` zeigt alles ohne Anmeldung, auch die Küchenangaben
+(sobald `kueche-offen.sql` ausgeführt ist). Anmelden braucht es nur, um
+die Sprache eines Haushalts zu speichern:
 
 - **Antworten**: Zusagen, Kinder, Plätze Standesamt (von 25), Schlafplätze,
   Frist, Gruppen, Haushalte ohne Antwort.
-- **Allergien und Buffet** (nur angemeldet): jede Küchenangabe mit
+- **Allergien und Buffet**: jede Küchenangabe mit
   automatischem Abgleich gegen die Buffet-Allergene – über Stichwörter in
   allen vier Sprachen. Findet viel, nicht alles; die Angaben selbst stehen
   immer darunter. Gerichte ganz ohne Zutaten werden eigens gemeldet.

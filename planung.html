@@ -274,8 +274,8 @@
         </div>
       </div>
       <p class="leiser" style="margin: 8px 0 0">
-        Ohne Anmeldung seht ihr alles außer den Küchenangaben – die gibt die
-        Datenbank nur an euch zwei heraus.
+        Alles ist auch ohne Anmeldung sichtbar, die Küchenangaben eingeschlossen.
+        Anmelden braucht es nur, um Sprachen der Haushalte zu speichern.
       </p>
       <div id="warnungen"></div>
 
@@ -348,7 +348,7 @@
           <button class="knopf leise" data-export="gaeste">Gäste und Antworten</button>
           <button class="knopf leise" data-export="speisen">Buffet</button>
           <button class="knopf leise" data-export="musik">Musikwünsche</button>
-          <button class="knopf leise" data-export="kueche" id="exportKueche" disabled>Küche (nur angemeldet)</button>
+          <button class="knopf leise" data-export="kueche" id="exportKueche" disabled>Küche</button>
         </div>
       </section>
     </main>
@@ -463,7 +463,7 @@
         profile = new Map(),
         speisen = [],
         musik = null, // null = Tabelle fehlt noch
-        kueche = null, // null = nicht angemeldet
+        kueche = null, // null = nicht ladbar (kueche-offen.sql fehlt)
         planer = false,
         sprachen = new Map(); // Haushalt -> Sprache, solange nicht gespeichert
 
@@ -528,11 +528,8 @@
         speisen = s.error ? [] : s.data || [];
         musik = m.error ? null : m.data || [];
 
-        kueche = null;
-        if (planer) {
-          const k = await db.from("kueche").select("*").order("erfasst", { ascending: false });
-          kueche = k.error ? null : k.data || [];
-        }
+        const k = await db.from("kueche").select("*").order("erfasst", { ascending: false });
+        kueche = k.error ? null : k.data || [];
       }
 
       function alles() {
@@ -615,12 +612,8 @@
 
       // ======================================================= Allergie-Abgleich
       function abgleich() {
-        if (!planer) {
-          $("abgleich").innerHTML = '<p class="leiser">Anmelden, um die Küchenangaben zu sehen. Die Datenbank gibt sie nur an euch zwei heraus.</p>';
-          return;
-        }
         if (kueche === null) {
-          $("abgleich").innerHTML = '<p class="hinweis warn">Die Küchenangaben ließen sich nicht laden. Ist erweiterung.sql ausgeführt?</p>';
+          $("abgleich").innerHTML = '<p class="hinweis warn">Die Küchenangaben ließen sich nicht laden: <b>kueche-offen.sql</b> im Supabase SQL-Editor ausführen – oder anmelden.</p>';
           return;
         }
         if (!kueche.length) {
