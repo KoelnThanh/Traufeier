@@ -272,19 +272,18 @@ Gäste sollen wissen, dass sich Wiederkommen lohnt:
 
 ### Trauung
 
-Im Trauzimmer sind 25 Plätze, eingeladen sind einzelne Menschen, nicht
-ganze Haushalte (`standesamt` = `Ja` oder `(Ja)`). Die Trauung ist
-bewusst ein kleiner, vertraulicher Rahmen:
+**Seit 09.12.2026 sind alle willkommen.** Im Trauzimmer gibt es 25
+Sitzplätze und dazu Stehplätze, so viele es braucht. Vorher war die
+Trauung nur für einzelne eingeladene Menschen gedacht und nur deren
+Haushalten sichtbar – das ist zurückgebaut:
 
-- **Sichtbar nur für Haushalte, in denen jemand eingeladen ist** – dort
-  aber für alle, damit Partner wissen, wer wann wo ist. Wer das nicht ist
-  und wer noch keinen Namen gewählt hat, sieht weder den Ablauf-Punkt
-  noch das Trauzimmer.
-- **Karte „Die Trauung“ in Mein Platz**: persönlich eingeladen oder wer
-  aus dem Haushalt dabei ist, Uhrzeit und der Grund (nur 25 Plätze).
-- **Treffpunkt für alle anderen**: steht in `sprachen.js` unter
-  `trauung.treffpunkt`. Leer = kein Absatz. Ein ganzer Satz, in allen
-  vier Sprachen.
+- **Ablauf-Punkt und Trauzimmer sehen alle**, auch wer noch keinen Namen
+  gewählt hat. Die Trauung steht im Ablauf nicht mehr gedämpft da.
+- **Treffen um 10:30 Uhr**, eine Viertelstunde vor Beginn (10:45). Steht
+  im Ablauf, beim Trauzimmer und im Kalendereintrag – als Text in
+  `sprachen.js`, in allen vier Sprachen.
+- **`standesamt` in der Gästeliste** zählt nur noch für `planung.html`
+  (wer einen Sitzplatz bekommt). In „Mein Platz“ steht dazu nichts mehr.
 
 ### Frist, Tag der Feier, danach
 
@@ -299,8 +298,7 @@ bewusst ein kleiner, vertraulicher Rahmen:
 ### Kalender
 
 „In meinen Kalender eintragen" baut die `.ics` im Browser, in der gewählten
-Sprache. Wer beim Standesamt dabei ist, bekommt zwei Termine, alle anderen
-nur die Feier. Die Zeitzone steht als vollständiger `VTIMEZONE`-Block drin,
+Sprache, mit zwei Terminen: Trauung und Feier. Die Zeitzone steht als vollständiger `VTIMEZONE`-Block drin,
 Zeilen werden nach Bytes gefaltet – ein vietnamesisches Zeichen ist bis zu
 drei Bytes lang.
 

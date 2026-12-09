@@ -75,7 +75,7 @@ export const ORTE = {
 // sprung: "buffet" oder "abends" fuehrt direkt in den Reiter Speisen.
 // leitung: zeigt "mit Amin" (FEIER.workshop), oeffnet seinen Steckbrief.
 export const ABLAUF = [
-  { zeit: "10:45", ort: "trauung", nebensache: true },
+  { zeit: "10:45", ort: "trauung" },
   { zeit: "12:30", ort: "fest" },
   { zeit: "13:30", sprung: "buffet" },
   { zeit: "15:30", leitung: true },

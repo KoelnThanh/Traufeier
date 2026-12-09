@@ -51,10 +51,9 @@ export const TEXTE = {
       "Lädt eine Termindatei – Handy und Rechner tragen sie von allein ein.",
     "kal.datumFehlt": "Das Datum steht noch nicht fest.",
     "kal.beide": "Trauung und Feier stehen in der Datei.",
-    "kal.feier": "Die Feier steht in der Datei.",
     "ics.trauungTitel": "Trauung Christina & Thanh",
     "ics.trauungText":
-      "Standesamtliche Trauung im kleinen Kreis. Bitte zehn Minuten früher da sein.",
+      "Standesamtliche Trauung. Wir treffen uns um 10:30 Uhr, eine Viertelstunde vor Beginn.",
     "ics.festTitel": "Traufeier Christina & Thanh",
     "ics.festText":
       "Die Feier in der Tanzschule. Alle Infos: https://traufeier.nthanh.de",
@@ -90,10 +89,7 @@ export const TEXTE = {
     "platz.versalien": "Dein Platz",
     "fakten.haushalt": "Haushalt",
     "fakten.schlafplatz": "Schlafplatz",
-    "fakten.trauung": "Trauung",
     "fakten.ortOffen": "Ja – Ort noch offen",
-    "fakten.dabei": "Du bist dabei",
-    "fakten.vorgemerkt": "Vorgemerkt",
 
 
     "schritte.titel": "Noch zu tun",
@@ -334,7 +330,7 @@ export const TEXTE = {
     ablauf: [
       [
         "Trauung",
-        "Standesamt, Trauzimmer im 1. OG – im kleinen Kreis, bis etwa 11:30 Uhr. Wer dabei ist, findet es in seinem Platz.",
+        "Standesamt, Trauzimmer im 1. OG, bis etwa 11:30 Uhr. Ihr seid alle herzlich willkommen – wir treffen uns um 10:30 Uhr.",
       ],
       [
         "Einlass",
@@ -377,10 +373,10 @@ export const TEXTE = {
 
     orteHinweise: {
       trauung: [
-        "<strong>Bitte zehn Minuten früher da sein.</strong> Um 11:30 Uhr wird der Raum wieder gebraucht.",
+        "<strong>Wir treffen uns um 10:30 Uhr</strong>, eine Viertelstunde vor Beginn. Um 11:30 Uhr wird der Raum wieder gebraucht.",
         "Parken: direkt am Verwaltungsgebäude, weitere Plätze am Eligiusplatz (rund 100 m) und am Peterboroughplatz.",
         "Verwaltungsgebäude II der Stadt Viersen, das Trauzimmer liegt im <strong>1. OG</strong>. Ein Aufzug führt hinauf – auch mit Rollstuhl oder Kinderwagen kein Problem.",
-        "25 Sitzplätze. Deshalb ist die Trauung der kleine Teil des Tages.",
+        "25 Sitzplätze, dazu Stehplätze, so viele es braucht – ihr seid alle willkommen.",
         "Standesamt Viersen: <a href='tel:+492162101253'>02162 101-253</a>",
       ],
       fest: [
@@ -422,10 +418,9 @@ export const TEXTE = {
       "Downloads a calendar file – your phone or computer adds it automatically.",
     "kal.datumFehlt": "The date isn't set yet.",
     "kal.beide": "The ceremony and the celebration are both in the file.",
-    "kal.feier": "The celebration is in the file.",
     "ics.trauungTitel": "Wedding ceremony Christina & Thanh",
     "ics.trauungText":
-      "Civil ceremony in a small circle. Please arrive ten minutes early.",
+      "Civil ceremony. We'll meet at 10:30, a quarter of an hour before it starts.",
     "ics.festTitel": "Celebration Christina & Thanh",
     "ics.festText":
       "The celebration at the dance school. All details: https://traufeier.nthanh.de",
@@ -460,10 +455,7 @@ export const TEXTE = {
     "platz.versalien": "Your spot",
     "fakten.haushalt": "Household",
     "fakten.schlafplatz": "Place to sleep",
-    "fakten.trauung": "Ceremony",
     "fakten.ortOffen": "Yes – place not decided yet",
-    "fakten.dabei": "You're on the list",
-    "fakten.vorgemerkt": "Pencilled in",
 
 
     "schritte.titel": "Still to do",
@@ -701,7 +693,7 @@ export const TEXTE = {
     ablauf: [
       [
         "Ceremony",
-        "Registry office, ceremony room on the 1st floor – in a small circle, until about 11:30. If you're part of it, you'll see it on your spot.",
+        "Registry office, ceremony room on the 1st floor, until about 11:30. You're all warmly welcome – we'll meet at 10:30.",
       ],
       [
         "Doors open",
@@ -744,10 +736,10 @@ export const TEXTE = {
 
     orteHinweise: {
       trauung: [
-        "<strong>Please arrive ten minutes early.</strong> The room is needed again at 11:30.",
+        "<strong>We'll meet at 10:30</strong>, a quarter of an hour before it starts. The room is needed again at 11:30.",
         "Parking: right by the building, with more spaces at Eligiusplatz (about 100 m) and Peterboroughplatz.",
         "Administrative Building II of the City of Viersen; the ceremony room is on the <strong>1st floor</strong>. A lift takes you up – no problem with a wheelchair or pram.",
-        "25 seats. That's why the ceremony is the small part of the day.",
+        "25 seats, plus as much standing room as we need – you're all welcome.",
         "Viersen registry office: <a href='tel:+492162101253'>+49 2162 101-253</a>",
       ],
       fest: [
@@ -792,10 +784,9 @@ export const TEXTE = {
       "Descarga un archivo de calendario: tu teléfono o computadora lo añade solo.",
     "kal.datumFehlt": "La fecha todavía no está fijada.",
     "kal.beide": "La ceremonia y la celebración están en el archivo.",
-    "kal.feier": "La celebración está en el archivo.",
     "ics.trauungTitel": "Boda civil Christina & Thanh",
     "ics.trauungText":
-      "Ceremonia civil en un círculo pequeño. Por favor, lleguen diez minutos antes.",
+      "Ceremonia civil. Nos encontramos a las 10:30, un cuarto de hora antes de empezar.",
     "ics.festTitel": "Celebración Christina & Thanh",
     "ics.festText":
       "La celebración en la escuela de baile. Toda la información: https://traufeier.nthanh.de",
@@ -830,10 +821,7 @@ export const TEXTE = {
     "platz.versalien": "Tu lugar",
     "fakten.haushalt": "Hogar",
     "fakten.schlafplatz": "Alojamiento",
-    "fakten.trauung": "Ceremonia",
     "fakten.ortOffen": "Sí – lugar por decidir",
-    "fakten.dabei": "Estás en la lista",
-    "fakten.vorgemerkt": "Apuntado provisionalmente",
 
 
     "schritte.titel": "Pendiente",
@@ -1074,7 +1062,7 @@ export const TEXTE = {
     ablauf: [
       [
         "Ceremonia",
-        "Registro civil, sala de bodas en el primer piso. En un círculo pequeño, hasta las 11:30 más o menos. Si formas parte, lo verás en tu lugar.",
+        "Registro civil, sala de bodas en el primer piso, hasta las 11:30 más o menos. Todos son bienvenidos: nos encontramos a las 10:30.",
       ],
       [
         "Llegada",
@@ -1117,10 +1105,10 @@ export const TEXTE = {
 
     orteHinweise: {
       trauung: [
-        "<strong>Lleguen diez minutos antes, por favor.</strong> A las 11:30 se vuelve a necesitar la sala.",
+        "<strong>Nos encontramos a las 10:30</strong>, un cuarto de hora antes de empezar. A las 11:30 se vuelve a necesitar la sala.",
         "Estacionamiento: justo al lado del edificio, y más plazas en Eligiusplatz (a unos 100 m) y en Peterboroughplatz.",
         "Edificio administrativo II de la ciudad de Viersen; la sala de bodas está en el <strong>primer piso</strong>. Hay ascensor: sin problema con silla de ruedas o cochecito.",
-        "25 asientos. Por eso la ceremonia es la parte pequeña del día.",
+        "25 asientos, y lugar de pie para todos los que haga falta: todos son bienvenidos.",
         "Registro civil de Viersen: <a href='tel:+492162101253'>+49 2162 101-253</a>",
       ],
       fest: [
@@ -1165,10 +1153,9 @@ export const TEXTE = {
       "Tải về một tệp lịch – điện thoại hoặc máy tính sẽ tự thêm vào.",
     "kal.datumFehlt": "Ngày vẫn chưa được ấn định.",
     "kal.beide": "Lễ đăng ký và buổi tiệc đều có trong tệp.",
-    "kal.feier": "Buổi tiệc có trong tệp.",
     "ics.trauungTitel": "Lễ đăng ký kết hôn Christina & Thanh",
     "ics.trauungText":
-      "Lễ đăng ký kết hôn trong phạm vi nhỏ. Vui lòng đến sớm mười phút.",
+      "Lễ đăng ký kết hôn. Chúng ta gặp nhau lúc 10:30, mười lăm phút trước khi bắt đầu.",
     "ics.festTitel": "Tiệc mừng Christina & Thanh",
     "ics.festText":
       "Buổi tiệc tại trường dạy nhảy. Mọi thông tin: https://traufeier.nthanh.de",
@@ -1204,10 +1191,7 @@ export const TEXTE = {
     "platz.versalien": "Chỗ của bạn",
     "fakten.haushalt": "Gia đình",
     "fakten.schlafplatz": "Chỗ ngủ",
-    "fakten.trauung": "Lễ đăng ký",
     "fakten.ortOffen": "Có – chưa rõ ở đâu",
-    "fakten.dabei": "Bạn có tên trong danh sách",
-    "fakten.vorgemerkt": "Đã ghi tên tạm",
 
 
     "schritte.titel": "Việc cần làm",
@@ -1448,7 +1432,7 @@ export const TEXTE = {
     ablauf: [
       [
         "Lễ đăng ký",
-        "Phòng hộ tịch, phòng làm lễ ở tầng 1 – trong phạm vi nhỏ, đến khoảng 11:30. Nếu bạn tham dự, bạn sẽ thấy ở chỗ của mình.",
+        "Phòng hộ tịch, phòng làm lễ ở tầng 1, đến khoảng 11:30. Mọi người đều được chào đón – chúng ta gặp nhau lúc 10:30.",
       ],
       [
         "Đón khách",
@@ -1491,10 +1475,10 @@ export const TEXTE = {
 
     orteHinweise: {
       trauung: [
-        "<strong>Vui lòng đến sớm mười phút.</strong> Đến 11:30 phòng sẽ được dùng tiếp.",
+        "<strong>Chúng ta gặp nhau lúc 10:30</strong>, mười lăm phút trước khi bắt đầu. Đến 11:30 phòng sẽ được dùng tiếp.",
         "Đậu xe: ngay cạnh tòa nhà, ngoài ra còn chỗ ở Eligiusplatz (khoảng 100 m) và Peterboroughplatz.",
         "Tòa nhà hành chính II của thành phố Viersen, phòng làm lễ ở <strong>tầng 1</strong>. Có thang máy – đi xe lăn hay đẩy xe em bé đều không sao.",
-        "25 chỗ ngồi. Vì vậy lễ đăng ký là phần nhỏ của ngày hôm đó.",
+        "25 chỗ ngồi, ngoài ra có chỗ đứng cho tất cả mọi người – ai cũng được chào đón.",
         "Phòng hộ tịch Viersen: <a href='tel:+492162101253'>+49 2162 101-253</a>",
       ],
       fest: [

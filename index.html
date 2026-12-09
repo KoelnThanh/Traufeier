@@ -2619,7 +2619,7 @@
       // Zwei Termine, damit jeder nur das im Kalender hat, was ihn angeht.
       // Die Zeitzone steht als vollstaendiger VTIMEZONE-Block drin: sonst
       // rutscht der Termin in manchen Kalendern um eine Stunde.
-      function icsBauen(mitTrauung) {
+      function icsBauen() {
         const tag = FEIER.tag.replace(/-/g, "");
         const jetzt =
           new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
@@ -2673,17 +2673,16 @@
           "END:VTIMEZONE",
         ];
 
-        if (mitTrauung)
-          zeilen.push(
-            ...termin(
-              "trauung",
-              t("ics.trauungTitel"),
-              FEIER.trauung.von,
-              FEIER.trauung.bis,
-              "trauung",
-              t("ics.trauungText"),
-            ),
-          );
+        zeilen.push(
+          ...termin(
+            "trauung",
+            t("ics.trauungTitel"),
+            FEIER.trauung.von,
+            FEIER.trauung.bis,
+            "trauung",
+            t("ics.trauungText"),
+          ),
+        );
         zeilen.push(
           ...termin(
             "fest",
@@ -2728,12 +2727,8 @@
         if (!/^\d{4}-\d{2}-\d{2}$/.test(FEIER.tag))
           return melde(t("kal.datumFehlt"), true);
 
-        const ich = gaeste.find((g) => g.name === ichName);
-        const mitTrauung =
-          !!ich && zurTrauung(ich);
-
         const url = URL.createObjectURL(
-          new Blob([icsBauen(mitTrauung)], {
+          new Blob([icsBauen()], {
             type: "text/calendar;charset=utf-8",
           }),
         );
@@ -2744,7 +2739,7 @@
         a.click();
         a.remove();
         setTimeout(() => URL.revokeObjectURL(url), 5000);
-        melde(t(mitTrauung ? "kal.beide" : "kal.feier"));
+        melde(t("kal.beide"));
       }
 
       // -------------------------------------------------------------- Kopf
@@ -2836,13 +2831,10 @@
                 : "";
       }
 
-      // ---------------------------------------------------------- Trauung
-      // Die Trauung ist bewusst klein und vertraulich. Sie steht nur bei
-      // Haushalten, in denen jemand eingeladen ist ("Ja" oder "(Ja)") –
-      // dort aber fuer alle, damit Partner wissen, wer wann wo ist.
-      // Unbekannte Besucher sehen sie nicht.
-      const zurTrauung = (g) => g.standesamt === "Ja" || g.standesamt === "(Ja)";
-
+      // ---------------------------------------------------------- Haushalt
+      // Die Trauung steht seit Dezember 2026 fuer alle da: Im Trauzimmer
+      // gibt es 25 Sitzplaetze und Stehplaetze, so viele es braucht.
+      // 'standesamt' in der Gaesteliste zaehlt nur noch fuer die Planung.
       const haushaltVon = (ich) =>
         ich.familie ? gaeste.filter((g) => g.familie === ich.familie) : [ich];
 
@@ -2852,11 +2844,6 @@
         } catch {
           return namen.join(", ");
         }
-      }
-
-      function trauungSichtbar() {
-        const ich = gaeste.find((g) => g.name === ichName);
-        return !!ich && haushaltVon(ich).some(zurTrauung);
       }
 
       // ------------------------------------------------------ Neuigkeiten
@@ -2968,10 +2955,8 @@
             if (s.zeit <= uhr) jetztIndex = i;
           });
 
-        const mitTrauung = trauungSichtbar();
         const ablaufTexte = L("ablauf") || [];
         $("ablauf").innerHTML = ABLAUF.map((s, i) => {
-          if (s.ort === "trauung" && !mitTrauung) return "";
           const [titel, text] = ablaufTexte[i] || ["", ""];
           return (
             '<li class="' +
@@ -3014,7 +2999,7 @@
           '<span class="unterschrift">Christina &amp; Thanh</span></p>';
 
         $("orte").innerHTML =
-          (mitTrauung ? ortkarte("trauung") : "") + ortkarte("fest");
+          ortkarte("trauung") + ortkarte("fest");
 
         $("karteFragen").hidden = !TRAUZEUGEN.length;
         $("trauzeugen").innerHTML = TRAUZEUGEN.map((z) => {
@@ -3164,8 +3149,6 @@
         $("meinName").textContent = ich.name;
         $("alsName").textContent = ich.name;
 
-        // Die Trauung steht nur bei denen, die sie betrifft – und dort als
-        // eine Zeile unter anderen, nicht als Schlagzeile.
         const zeilen = [[t("fakten.haushalt"), ich.familie || "–"]];
         const schlafText = !ich.schlafplatz
           ? null
@@ -3173,11 +3156,6 @@
             ? t("fakten.ortOffen")
             : ich.schlafort;
         if (schlafText) zeilen.push([t("fakten.schlafplatz"), schlafText]);
-        if (zurTrauung(ich))
-          zeilen.push([
-            t("fakten.trauung"),
-            t(ich.standesamt === "Ja" ? "fakten.dabei" : "fakten.vorgemerkt"),
-          ]);
 
         $("meineFakten").innerHTML = zeilen
           .map(([k, v]) => "<dt>" + esc(k) + "</dt><dd>" + esc(v) + "</dd>")
