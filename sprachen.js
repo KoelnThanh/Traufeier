@@ -334,7 +334,7 @@ export const TEXTE = {
       ],
       [
         "Einlass",
-        "Ankommen, anstoßen, Zeit zum Reden.",
+        "Ankommen, Zeit zum Reden.",
       ],
       [
         "Mittagsbuffet",
@@ -697,7 +697,7 @@ export const TEXTE = {
       ],
       [
         "Doors open",
-        "Arrive, raise a glass, time to talk.",
+        "Arrive, time to talk.",
       ],
       [
         "Lunch buffet",
@@ -1066,7 +1066,7 @@ export const TEXTE = {
       ],
       [
         "Llegada",
-        "Llegar, brindar, tiempo para charlar.",
+        "Llegar, tiempo para charlar.",
       ],
       [
         "Bufé del mediodía",
@@ -1436,7 +1436,7 @@ export const TEXTE = {
       ],
       [
         "Đón khách",
-        "Đến nơi, nâng ly, trò chuyện cùng nhau.",
+        "Đến nơi, trò chuyện cùng nhau.",
       ],
       [
         "Buffet trưa",
